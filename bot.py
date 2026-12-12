@@ -1,4 +1,4 @@
- asyncio
+import asyncio
 import aiosqlite
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import Command
@@ -13,7 +13,7 @@ from datetime import datetime, timedelta
 
 # ================= НАСТРОЙКИ =================
 TOKEN = 9179715915:AAGY60BNjTCMKNFD0ZOEYr4UT0b7EhQwxLM
-ADMIN_ID =     8858183798         # твой telegram ID (узнать: @userinfobot)
+ADMIN_ID =   8858183798    # твой telegram ID
 PREMIUM_PRICE_STARS = 150         # цена премиума в звёздах
 PREMIUM_DAYS = 30                 # срок действия
 
@@ -49,7 +49,6 @@ async def get_user(tg_id):
         return await cur.fetchone()
 
 def is_premium(user_row):
-    """Проверка активен ли премиум."""
     if not user_row["premium_until"]:
         return False
     try:
