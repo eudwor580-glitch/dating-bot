@@ -12,7 +12,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 from datetime import datetime, timedelta
 
 # ================= НАСТРОЙКИ =================
-TOKEN = 9179715915:AAGY60BNjTCMKNFD0ZOEYr4UT0b7EhQwxLM
+TOKEN = "9179715915:AAGY60BNjTCMKNFD0ZOEYr4UT0b7EhQwxLM"
 ADMIN_ID =   8858183798    # твой telegram ID
 PREMIUM_PRICE_STARS = 150         # цена премиума в звёздах
 PREMIUM_DAYS = 30                 # срок действия
